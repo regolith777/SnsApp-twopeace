@@ -25,11 +25,5 @@ node_modules/
 /plugins/
 /platforms/
 
-# 署名キー・ビルド成果物（GitHub に上げない）
-*.jks
-*.keystore
-*.aab
-*.apk
-
 # IDE
 .idea/
